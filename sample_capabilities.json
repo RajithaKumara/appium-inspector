@@ -1,0 +1,6 @@
+{
+    "platformName": "Android",
+    "appium:automationName": "UiAutomator2",
+    "appium:appPackage": "com.orangehrm.opensource",
+    "appium:appActivity": "com.orangehrm.opensource.MainActivity"
+}
